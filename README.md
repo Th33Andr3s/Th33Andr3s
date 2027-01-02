@@ -5,8 +5,8 @@
 </p>
 
 <p align="center">
-  <a href="https://th33andr3s.github.io/porfatolio-personal/"><img src="https://img.shields.io/badge/Portafolio-FF5B1F?style=for-the-badge" alt="Portafolio" /></a>
-  <a href="https://th33andr3s.github.io/porfatolio-personal/olaya-software/"><img src="https://img.shields.io/badge/Olaya_Software-0C1017?style=for-the-badge" alt="Olaya Software" /></a>
+  <a href="https://olayasoftware.com/portafolio/"><img src="https://img.shields.io/badge/Portafolio-FF5B1F?style=for-the-badge" alt="Portafolio" /></a>
+  <a href="https://olayasoftware.com/"><img src="https://img.shields.io/badge/Olaya_Software-0C1017?style=for-the-badge" alt="Olaya Software" /></a>
   <a href="https://www.linkedin.com/in/andres-felipe-olaya-cadena-8b0837210/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
 </p>
 
@@ -15,14 +15,14 @@ Ingeniero de Sistemas con más de 4 años de experiencia en datos, desarrollo de
 - **Hoy:** Analista de desarrollo (Data-AI) en Falabella de Colombia, responsable técnico de iniciativas de IA/ML para centros de distribución.
 - **Qué hago:** pipelines sobre BigQuery y Oracle, reportería ejecutiva automatizada con Gemini API y dashboards sobre más de 5 millones de registros.
 - **Antes:** desarrollo full-stack de aplicaciones logísticas en producción 24/7.
-- **Por mi cuenta:** [Olaya Software](https://th33andr3s.github.io/porfatolio-personal/olaya-software/), software a la medida, automatización, y datos e IA para negocios.
+- **Por mi cuenta:** [Olaya Software](https://olayasoftware.com/), software a la medida, automatización, [páginas web](https://olayasoftware.com/paginas-web/), y datos e IA para negocios.
 
 ## Proyecto principal
 
-### [Simulador de centro de distribución](https://th33andr3s.github.io/projects/warehouse_dashboard/)
+### [Simulador de centro de distribución](https://olayasoftware.com/herramientas/warehouse_dashboard/)
 
-<a href="https://th33andr3s.github.io/projects/warehouse_dashboard/">
-  <img src="https://th33andr3s.github.io/porfatolio-personal/assets/img/projects/warehouse-simulator.jpg" width="640" alt="Vista 3D del simulador con muelles, reserva, empaque y despacho" />
+<a href="https://olayasoftware.com/herramientas/warehouse_dashboard/">
+  <img src="https://olayasoftware.com/portafolio/assets/img/projects/warehouse-simulator.jpg" width="640" alt="Vista 3D del simulador con muelles, reserva, empaque y despacho" />
 </a>
 
 Una bodega completa en 3D: camiones, 10 muelles, inventario, reserva, pedidos y despachos por ciudad. Mide la entrega a tiempo (OTD) y permite provocar problemas para ver cómo responde la operación. El motor de eventos es propio y sus resultados se pueden repetir con una semilla.
@@ -33,11 +33,11 @@ Una bodega completa en 3D: camiones, 10 muelles, inventario, reserva, pedidos y 
 
 | Proyecto | Qué hace | Tecnología |
 |---|---|---|
-| [Cotizaciones y cuentas de cobro](https://th33andr3s.github.io/projects/quotes_and_bills/) | Crea documentos en PDF con el logo del negocio. No pide cuenta y los datos se quedan en el navegador. | JavaScript |
-| [Códigos QR y de barras](https://th33andr3s.github.io/projects/generator_barcodes_qr/) | Genera QR y seis tipos de código de barras, con codificadores escritos desde cero. | JavaScript, SVG, Canvas |
+| [Cotizaciones y cuentas de cobro](https://olayasoftware.com/herramientas/quotes_and_bills/) | Crea documentos en PDF con el logo del negocio. No pide cuenta y los datos se quedan en el navegador. | JavaScript |
+| [Códigos QR y de barras](https://olayasoftware.com/herramientas/generator_barcodes_qr/) | Genera QR y seis tipos de código de barras, con codificadores escritos desde cero. | JavaScript, SVG, Canvas |
 | [Recordatorio+](https://play.google.com/store/apps/details?id=aws.dev.layer.recordatorios) | App de recordatorios con repeticiones, publicada en Google Play. | Kotlin, Android |
 
-Hay 14 herramientas en el [portal de proyectos](https://th33andr3s.github.io/projects/), con su [código abierto](https://github.com/Th33Andr3s/projects).
+Hay 14 herramientas para usar gratis en el [portal de proyectos](https://olayasoftware.com/herramientas/).
 
 ## Tecnologías
 
